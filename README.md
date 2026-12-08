@@ -2,9 +2,9 @@
 
 # This is a readme file.
 
-- [ ]1. Functions
-- [ ]2. Conditionals
-- [ ]3. For Loops
+- [ ] 1. Functions
+- [ ] 2. Conditionals
+- [ ] 3. For Loops
 [ ]4. Input/Output
 [ ]5. Case statements
 [ ]6. Indexed arrays
