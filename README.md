@@ -3,45 +3,45 @@
 # This is a readme file.
 
 1. Functions
-2. [Conditionals](Conditionals-In-Bash/)
-3. [For Loops](For-Loops/)
-4. [Input/Output](Input-Output/)
-5. [Case statements](Case-Statements/)
-6. [Indexed arrays](Indexed-Arrays/)
-7. [Associative arrays](Associative-Arrays/)
-8. [IFS variable](The-IFS-Variable/)
-9. [Command substitution](Command-Substitution/)
-10. [Arithmetic expression](Arithmetic-Expressions/)
-11. [Process substitution](Process-Substitution/)
-12. [cut and tr](Cut-and-Tr/)
-13. [find command](Find-Files-Directories/)
-14. [bash arguments](Bash-Arguments/)
-15. [pipe status](PipeStatus/)
-16. [timing commands](Timing/)
-17. [sourcing code](Sourcing/)
-18. [curlies vs. parentheses](Curlies/)
-19. [return vs. output](Return-Output/)
-20. [parameter expansion](Parameter-Expansion/)
-21. [array expansion](Array-Expansion/)
-22. [basic globbing](Globbing/)
-23. [extended globbing](Extended-Globbing/)
-24. [glob shell options](Globbing-Options/)
-25. [brace expansion](Brace-Expansion/)
-26. [numeric brace expansion](Numeric-Brace-Expansion/)
-27. [understanding printf](Printf-Practice/)
-28. [date formatting](Date-Formatting/)
-29. [regular expressions](Regex-Practice/)
-30. [using mapfile](Mapfile-Practice/)
-31. [brackets vs. test](Brackets-Test/)
-32. [special strings](Special-Strings/)
-33. [trap signals](Trap-Practice/)
-34. [named pipes](Named-Pipes/)
-35. [color output](Color-Output/)
-36. [cursor commands](Cursor-Commands/)
-37. [is a tty](TTY-TeleTypeWriter/)
+2. Conditionals
+3. For Loops
+4. Input/Output
+5. Case statements
+6. Indexed arrays
+7. Associative arrays
+8. IFS variable
+9. Command substitution
+10. Arithmetic expression
+11. Process substitution
+12. cut and tr
+13. find command
+14. bash arguments
+15. pipe status
+16. timing commands
+17. sourcing code
+18. curlies vs. parentheses
+19. return vs. output
+20. parameter expansion
+21. array expansion
+22. basic globbing
+23. extended globbing
+24. glob shell options
+25. brace expansion
+26. numeric brace expansion
+27. understanding printf
+28. date formatting
+29. regular expressions
+30. using mapfile
+31. brackets vs. test
+32. special strings
+33. trap signals
+34. named pipes
+35. color output
+36. cursor commands
+37. is a tty
 38. customizing bash
 39. readline shortcuts
-40. [pitfall: is](Bash-Pitfall/)
-41. [aliases with arguments](Alias-With-Arguments/)
-42. [pitfall: string length](Bash-Pitfall-String/)
+40. pitfall: is
+41. aliases with arguments
+42. pitfall: string length
 43. forkbomb
