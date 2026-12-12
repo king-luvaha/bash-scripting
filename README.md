@@ -1,6 +1,6 @@
 # Bash Practice & Notes
 
-1. [Functions](Functions/)
+1. Functions
 2. [Conditionals](Conditionals-In-Bash/)
 3. [For Loops](For-Loops/)
 4. [Input/Output](Input-Output/)
@@ -37,9 +37,9 @@
 35. [color output](Color-Output/)
 36. [cursor commands](Cursor-Commands/)
 37. [is a tty](TTY-TeleTypeWriter/)
-38. [customizing bash](Customizing-Bash/)
-39. [readline shortcuts](Readline-Shortcuts/)
+38. customizing bash
+39. readline shortcuts
 40. [pitfall: is](Bash-Pitfall/)
 41. [aliases with arguments](Alias-With-Arguments/)
 42. [pitfall: string length](Bash-Pitfall-String/)
-43. [forkbomb](Forkbomb/)
+43. forkbomb
